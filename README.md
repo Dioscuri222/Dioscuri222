@@ -19,7 +19,6 @@ Software developer building **Android apps**, **full-stack web services**, and *
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**Lyta**](https://github.com/Dioscuri222/Lyta) | AI Chat Companion | Python |
-| [**GameVault-Rendra**](https://github.com/Dioscuri222/GameVault-Rendra) | Android game collection & vault app | Kotlin |
 | [**0220_SoundVault**](https://github.com/Dioscuri222/0220_SoundVault) | Mobile audio & sound library app | Kotlin |
 | [**D-Massiv_imageGenHybrid**](https://github.com/Dioscuri222/D-Massiv_imageGenHybrid) | Hybrid image generation workflow | Python |
 | [**220_ORMCleanArchitecture**](https://github.com/Dioscuri222/220_ORMCleanArchitecture) | Clean architecture backend with ORM & JWT auth | JavaScript |
