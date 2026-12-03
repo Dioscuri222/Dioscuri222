@@ -1,5 +1,6 @@
 # Fasya Tri.N
 
+https://fasyatri-dev.ai.studio/
 Software developer building **Android apps**, **full-stack web services**, and **AI-powered tools**.
 
 - Developing native Android experiences with **Kotlin** and **Jetpack Compose**
